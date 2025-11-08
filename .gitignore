@@ -1,0 +1,130 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.suo
+*.user
+*.tmp
+*.bak
+
+# Build and Compilation Files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.pdb
+*.ilk
+
+# Log Files
+*.log
+logs/
+*.debug
+
+# Temporary Files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# FPGA Specific
+*.bit
+*.bin
+*.sof
+*.pof
+*.jic
+*.rbf
+*.elf
+*.hex
+*.srec
+*.map
+*.lst
+
+# Simulation Files
+*.vcd
+*.wlf
+*.do
+*.tcl~
+*.jou
+
+# EPICS Specific
+*.ioc~
+*.dbd~
+*.db~
+*.caput
+*.caget
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Microsoft Office
+*.tmp
+~$*
+
+# Backup files
+*.bak
+*.backup
+*.orig
+*.old
+
+# Project specific
+.vivado/
+.quartus/
+.modelsim/
+*.vivado/
+*.quartus/
+*.modelsim/
+
+# Local configuration
+config.local
+*.local
